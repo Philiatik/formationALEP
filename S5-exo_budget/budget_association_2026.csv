@@ -1,0 +1,13 @@
+Mois,Poste,Dépenses (€),Recettes (€),Solde (€),Catégorie
+Janvier,Loyer,1200,0,-1200,Dépenses fixes
+Janvier,Salaire bénévole,0,500,500,Recettes
+Janvier,Matériel bureau,300,0,-300,Dépenses variables
+Janvier,Dons,0,2000,2000,Recettes
+Février,Loyer,1200,0,-1200,Dépenses fixes
+Février,Électricité,150,0,-150,Dépenses fixes
+Février,Événement,800,0,-800,Dépenses variables
+Février,Cotisations,0,1500,1500,Recettes
+Mars,Loyer,1200,0,-1200,Dépenses fixes
+Mars,Assurance,200,0,-200,Dépenses fixes
+Mars,Communication,400,0,-400,Dépenses variables
+Mars,Subvention,0,3000,3000,Recettes
